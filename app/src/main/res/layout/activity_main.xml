@@ -30,7 +30,7 @@
             android:layout_height="40dp"
             android:layout_weight="1"
             android:background="@drawable/input_rounded"
-            android:hint="搜尋或輸入 YouTube 網址"
+            android:hint="@string/hint_search_or_url"
             android:textColor="#FFFFFF"
             android:textSize="13sp"
             android:paddingStart="12dp"

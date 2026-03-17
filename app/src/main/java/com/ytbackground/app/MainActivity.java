@@ -191,7 +191,7 @@ public class MainActivity extends AppCompatActivity {
         super.onPause();
         // Do NOT call webView.onPause() - this is key to background playback
         // webView.onPause(); <-- intentionally commented out
-        Toast.makeText(this, "音訊將在背景繼續播放", Toast.LENGTH_SHORT).show();
+        Toast.makeText(this, getString(R.string.toast_background_audio), Toast.LENGTH_SHORT).show();
     }
 
     @Override

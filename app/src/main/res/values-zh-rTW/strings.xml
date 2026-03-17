@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YT背景播放</string>
+    <string name="hint_search_or_url">搜尋或輸入 YouTube 網址</string>
+    <string name="toast_background_audio">音訊將在背景繼續播放</string>
+    <string name="notification_channel_name">YouTube 背景播放</string>
+    <string name="notification_channel_desc">保持 YouTube 在背景播放</string>
+    <string name="notification_title">YT 背景播放</string>
+    <string name="notification_content">YouTube 正在背景播放中...</string>
+</resources>

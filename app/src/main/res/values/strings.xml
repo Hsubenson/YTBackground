@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YT Background Play</string>
+    <string name="hint_search_or_url">Search or enter YouTube URL</string>
+    <string name="toast_background_audio">Audio will continue playing in background</string>
+    <string name="notification_channel_name">YouTube Background Play</string>
+    <string name="notification_channel_desc">Keep YouTube playing in background</string>
+    <string name="notification_title">YT Background Play</string>
+    <string name="notification_content">YouTube is playing in the background...</string>
+</resources>
